@@ -12,7 +12,7 @@ void khoitao(){
 }
 
 void sinh(){
-    int i = n;
+    int i = k;
     while(i >= 1 && X[i]=n-k+i){
         --i;
     }
