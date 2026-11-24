@@ -29,7 +29,7 @@ int main(){
 
     //duyet bang for-each
 
-    for(auto x:v) cout << v <<" ";
+    for(auto x:v) cout << x << " ";
 
     return 0;
 }
