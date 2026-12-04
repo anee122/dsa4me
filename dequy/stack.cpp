@@ -3,17 +3,17 @@ using namespace std;
 #define ll long long
 
 int main() {
-    ios_base::sync_with_stdio(false);
-    cin.tie(NULL);
-    stack <int> s;      //head = empty
-    s.push(1);          //1(head)        
-    s.push(2);          //1 2(head) 
-    s.push(3);          //1 2 3(head)
+    stack<int> s;                                 // push, pop, top, empty, size
+    s.push(1); s.push(2); s.push(3);
+    cout << s.top() << " " << s.size() << endl;   // 3 3
+    s.pop();                                      // pop() KHÔNG trả về giá trị → lấy top() trước
 
-    while(!s.empty()){
-        cout << s.top() << endl;  //--> 1 2(head) //--> 1(head)
-        s.pop();
-    }
-    //output : 3 2 1
+    queue<int> q;                                 // push, pop, front, back, empty, size
+    q.push(1); q.push(2); q.push(3);
+    cout << q.front() << " " << q.back() << endl; // 1 3
+
+    deque<int> d;                                 // push_front/back, pop_front/back, front, back, [i]
+    d.push_back(1); d.push_front(0); d.push_back(2);
+    cout << d.front() << " " << d.back() << " " << d[1] << endl;   // 0 2 1
     return 0;
 }
